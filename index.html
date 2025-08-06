@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+<div id="loginSection">
+  <!-- username input + login button -->
+</div>
+
+<body>
+    <div id="loginSection">
+  <h2>Login or Signup</h2>
+  <input type="text" id="usernameInput" placeholder="Enter your username" />
+  <button onclick="login()">Enter</button>
+  </div>
+
+  <main>
+    <section id="postBox">
+      <h2>Share Your Idea 💡</h2>
+      <textarea id="ideaInput" placeholder="What's on your mind?"></textarea><br>
+      <input type="file" id="imageInput" accept="image/*"><br>
+      <button onclick="postIdea()">Post Idea</button>
+      <button onclick="clearAll()">🧼 Clear All Posts</button>
+    </section>
+
+    <section id="ideaFeed">
+      <!-- Posts will be inserted here -->
+    </section>
+  </main>
+</body>
+
+
+
+  <footer>
+    <p>&copy; 2025 My Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
